@@ -1,0 +1,20 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Countess API: detection pipeline (Claude + SAM 3), invoices"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.14.0",
+    "fastapi>=0.165.0",
+    "modal>=1.6.4",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "pillow-heif>=1.9.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "supabase>=2.34.1",
+    "supervision>=0.32.3",
+    "uvicorn[standard]>=0.55.0",
+]

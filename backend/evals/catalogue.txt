@@ -1,0 +1,14 @@
+Coca-Cola 1.0L bottle
+Coca-Cola Light 1.0L bottle
+Coca-Cola Zero 1.0L bottle
+Fanta Orange 1.0L bottle
+Fanta Lemon 1.0L bottle
+Sprite 1.0L bottle
+mezzo mix 1.0L bottle
+Rhön Sprudel Naturell 1.0L bottle
+Rhön Sprudel Medium 1.0L bottle
+Budweiser Budvar 500ml can
+Pilsner Urquell 500ml can
+Unplug Beer 330ml can
+Coca-Cola 330ml can
+Red Bull 250ml can
