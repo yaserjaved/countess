@@ -29,6 +29,20 @@ Live: https://countess.vercel.app
   stock-take, ranked by value.
 - Works without signal: photos wait on the phone and send themselves later.
 
+## Screens
+
+A delivery check from start to claim: read the invoice, count the crates, flag the shortfall, draft the email.
+
+![Delivery check in four steps](docs/steps.png)
+
+The app itself: home, the delivery check camera, and settings (where simulated sales are created or a till export is imported).
+
+![Countess app screens](docs/app-screens.png)
+
+Everything a delivery can get wrong, from the landing page:
+
+![Countess features](docs/features.png)
+
 ## Sales data is simulated
 
 The demo has no real till. Sales used for stock-loss checks are **simulated**: six months of daily
